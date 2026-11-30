@@ -47,12 +47,12 @@ I'm **self-taught**, and I use AI as a coding partner while learning by building
 
 <td width="33%" valign="top">
 
-<h3>▣ NobiDownloader</h3>
+<h3>▣ Nobi-Scan</h3>
 
-<p>Free, open-source Windows desktop app for downloading supported online media as video or MP3</p>
+<p>Offline Android document scanner and PDF toolkit.</p>
 
 <p>
-<code>Python</code>
+<code>Kotlin</code>
 </p>
 
 <p>
@@ -60,7 +60,28 @@ I'm **self-taught**, and I use AI as a coding partner while learning by building
 </p>
 
 <p>
-<a href="https://github.com/NavajyotiBayan/NobiDownloader"><b>View repository →</b></a>
+<a href="https://github.com/NavajyotiBayan/Nobi-Scan"><b>View repository →</b></a>
+</p>
+
+</td>
+
+
+<td width="33%" valign="top">
+
+<h3>▣ AirportQCA</h3>
+
+<p>QCA9377 Wi-Fi kext for macOS Tahoe, tested on OpenCore with sleep/wake recovery.</p>
+
+<p>
+<code>C++</code>
+</p>
+
+<p>
+⭐ 0 &nbsp; · &nbsp; 🍴 0
+</p>
+
+<p>
+<a href="https://github.com/NavajyotiBayan/AirportQCA"><b>View repository →</b></a>
 </p>
 
 </td>
@@ -82,27 +103,6 @@ I'm **self-taught**, and I use AI as a coding partner while learning by building
 
 <p>
 <a href="https://github.com/NavajyotiBayan/PhotoChronicle"><b>View repository →</b></a>
-</p>
-
-</td>
-
-
-<td width="33%" valign="top">
-
-<h3>▣ IDM-Tool</h3>
-
-<p>A project by Navajyoti Bayan.</p>
-
-<p>
-<code>PowerShell</code>
-</p>
-
-<p>
-⭐ 0 &nbsp; · &nbsp; 🍴 0
-</p>
-
-<p>
-<a href="https://github.com/NavajyotiBayan/IDM-Tool"><b>View repository →</b></a>
 </p>
 
 </td>
