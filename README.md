@@ -77,7 +77,7 @@ I'm **self-taught**, and I use AI as a coding partner while learning by building
 </p>
 
 <p>
-⭐ 0 &nbsp; · &nbsp; 🍴 0
+⭐ 0 &nbsp; · &nbsp; 🍴 2
 </p>
 
 <p>
