@@ -47,27 +47,6 @@ I'm **self-taught**, and I use AI as a coding partner while learning by building
 
 <td width="33%" valign="top">
 
-<h3>▣ Nobi-Scan</h3>
-
-<p>Offline Android document scanner and PDF toolkit.</p>
-
-<p>
-<code>Kotlin</code>
-</p>
-
-<p>
-⭐ 0 &nbsp; · &nbsp; 🍴 0
-</p>
-
-<p>
-<a href="https://github.com/NavajyotiBayan/Nobi-Scan"><b>View repository →</b></a>
-</p>
-
-</td>
-
-
-<td width="33%" valign="top">
-
 <h3>▣ AirportQCA</h3>
 
 <p>QCA9377 Wi-Fi kext for macOS Tahoe, tested on OpenCore with sleep/wake recovery.</p>
@@ -82,6 +61,27 @@ I'm **self-taught**, and I use AI as a coding partner while learning by building
 
 <p>
 <a href="https://github.com/NavajyotiBayan/AirportQCA"><b>View repository →</b></a>
+</p>
+
+</td>
+
+
+<td width="33%" valign="top">
+
+<h3>▣ Nobi-Scan</h3>
+
+<p>Offline Android document scanner and PDF toolkit.</p>
+
+<p>
+<code>Kotlin</code>
+</p>
+
+<p>
+⭐ 0 &nbsp; · &nbsp; 🍴 0
+</p>
+
+<p>
+<a href="https://github.com/NavajyotiBayan/Nobi-Scan"><b>View repository →</b></a>
 </p>
 
 </td>
