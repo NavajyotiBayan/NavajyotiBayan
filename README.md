@@ -68,6 +68,27 @@ I'm **self-taught**, and I use AI as a coding partner while learning by building
 
 <td width="33%" valign="top">
 
+<h3>▣ Nobi_Integrity_Fix</h3>
+
+<p>Hardware-grade Play Integrity suite combining TEESimulator-RS, PlayIntegrityFork, Google CRL checks, and an offline-first WebUI</p>
+
+<p>
+<code>Shell</code>
+</p>
+
+<p>
+⭐ 0 &nbsp; · &nbsp; 🍴 0
+</p>
+
+<p>
+<a href="https://github.com/NavajyotiBayan/Nobi_Integrity_Fix"><b>View repository →</b></a>
+</p>
+
+</td>
+
+
+<td width="33%" valign="top">
+
 <h3>▣ Nobi-Scan</h3>
 
 <p>Offline Android document scanner and PDF toolkit.</p>
@@ -86,6 +107,8 @@ I'm **self-taught**, and I use AI as a coding partner while learning by building
 
 </td>
 
+</tr>
+<tr>
 
 <td width="33%" valign="top">
 
@@ -107,6 +130,8 @@ I'm **self-taught**, and I use AI as a coding partner while learning by building
 
 </td>
 
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 
