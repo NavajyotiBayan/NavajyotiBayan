@@ -108,31 +108,6 @@ I'm **self-taught**, and I use AI as a coding partner while learning by building
 </td>
 
 </tr>
-<tr>
-
-<td width="33%" valign="top">
-
-<h3>▣ PhotoChronicle</h3>
-
-<p>Google Takeout photo organizer for restoring timestamps and organizing your media.</p>
-
-<p>
-<code>Python</code>
-</p>
-
-<p>
-⭐ 0 &nbsp; · &nbsp; 🍴 0
-</p>
-
-<p>
-<a href="https://github.com/NavajyotiBayan/PhotoChronicle"><b>View repository →</b></a>
-</p>
-
-</td>
-
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
-</tr>
 </table>
 
 <!-- PINNED:END -->
