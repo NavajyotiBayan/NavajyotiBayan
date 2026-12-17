@@ -49,7 +49,7 @@ I'm **self-taught**, and I use AI as a coding partner while learning by building
 
 <h3>▣ AirportQCA</h3>
 
-<p>QCA9377 Wi-Fi kext for macOS Tahoe, tested on OpenCore with sleep/wake recovery.</p>
+<p>QCA9377 Bluetooth kext </p>
 
 <p>
 <code>C++</code>
@@ -77,7 +77,7 @@ I'm **self-taught**, and I use AI as a coding partner while learning by building
 </p>
 
 <p>
-⭐ 10 &nbsp; · &nbsp; 🍴 0
+⭐ 12 &nbsp; · &nbsp; 🍴 0
 </p>
 
 <p>
