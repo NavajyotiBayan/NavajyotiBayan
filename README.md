@@ -49,7 +49,7 @@ I'm **self-taught**, and I use AI as a coding partner while learning by building
 
 <h3>▣ AirportQCA</h3>
 
-<p>QCA9377 Bluetooth kext </p>
+<p>QCA9377 Wifi &amp; Bluetooth kext </p>
 
 <p>
 <code>C++</code>
