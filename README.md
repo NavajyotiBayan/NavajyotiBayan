@@ -1,43 +1,36 @@
 <div align="center">
 
-# `Navajyoti Bayan`
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+  <img alt="Navajyoti Bayan — F3arLeSS" src="./assets/hero-dark.svg" width="100%">
+</picture>
 
-### `F3arLeSS`
+<br><br>
 
-**Freelance Whiteboard Animator · Political Science · Tech & AI Explorer · Vibe Coder**
-
-<br>
-
-> **I started with animation. I became curious about technology.**
->
-> **Now I build tools for problems I want to solve.**
-
-<br>
-
-`AI` · `Automation` · `Python` · `JavaScript` · `PowerShell` · `Web Tools`
+[![Website](https://img.shields.io/badge/website-navajyoti.online-0b1210?style=for-the-badge&logo=googlechrome&logoColor=39ff88&labelColor=111d18)](https://navajyoti.online)
+[![GitHub](https://img.shields.io/badge/github-@NavajyotiBayan-0b1210?style=for-the-badge&logo=github&logoColor=39ff88&labelColor=111d18)](https://github.com/NavajyotiBayan)
+[![Mode](https://img.shields.io/badge/mode-vibe_coding-0b1210?style=for-the-badge&labelColor=111d18&color=10261b)](https://github.com/NavajyotiBayan?tab=repositories)
 
 </div>
 
 ---
 
-## `> about_me`
+## `// about_me`
 
-I'm a **freelance whiteboard animator** with a background in **Political Science**.
+I started as a **freelance whiteboard animator** with a background in **Political Science**. No traditional CS path — just curiosity, everyday friction, and the habit of pairing with AI to build tools that actually solve my own problems.
 
-My interest in computers, technology and AI gradually turned into a habit:
+<br>
 
-```text
-problem → "can I solve this?" → learn → experiment → build
-```
-
-I don't come from a traditional computer-science path.
-I'm **self-taught**, and I use AI as a coding partner while learning by building things that are actually useful to me.
-
-**That's what I call vibe coding.**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/loop-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/loop-light.svg">
+  <img alt="Problem to shipped tool workflow: Problem, Ask Why, Learn + AI, Prototype, Ship Tool" src="./assets/loop-dark.svg" width="100%">
+</picture>
 
 ---
 
-## `> pinned_projects`
+## `// pinned_projects`
 
 <!-- PINNED:START -->
 <!-- Automatically generated from your GitHub pinned repositories. -->
@@ -49,14 +42,14 @@ I'm **self-taught**, and I use AI as a coding partner while learning by building
 
 <h3>▣ AirportQCA</h3>
 
-<p>QCA9377 Wifi &amp; Bluetooth kext </p>
+<p>QCA9377 Wifi &amp; Bluetooth kext</p>
 
 <p>
 <code>C++</code>
 </p>
 
 <p>
-⭐ 1 &nbsp; · &nbsp; 🍴 2
+★ 1 &nbsp;·&nbsp; 2 forks
 </p>
 
 <p>
@@ -77,7 +70,7 @@ I'm **self-taught**, and I use AI as a coding partner while learning by building
 </p>
 
 <p>
-⭐ 12 &nbsp; · &nbsp; 🍴 0
+★ 12 &nbsp;·&nbsp; 0 forks
 </p>
 
 <p>
@@ -98,7 +91,7 @@ I'm **self-taught**, and I use AI as a coding partner while learning by building
 </p>
 
 <p>
-⭐ 0 &nbsp; · &nbsp; 🍴 0
+★ 0 &nbsp;·&nbsp; 0 forks
 </p>
 
 <p>
@@ -114,19 +107,40 @@ I'm **self-taught**, and I use AI as a coding partner while learning by building
 
 ---
 
-## `> now`
-
-```text
-● LEARNING    AI · Python · Web · Automation
-● BUILDING    Small tools for real problems
-● EXPLORING   New ways to make work simpler
-```
+## `// toolkit`
 
 <div align="center">
 
-### `Curiosity → Experiment → Build`
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/toolkit-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/toolkit-light.svg">
+  <img alt="Toolkit: Python, Shell, Kotlin, PowerShell, C++, JavaScript, HTML / CSS, AI Automation" src="./assets/toolkit-dark.svg" width="100%">
+</picture>
 
-[![GitHub](https://img.shields.io/badge/GitHub-NavajyotiBayan-0b1210?style=for-the-badge&logo=github&logoColor=39ff88)](https://github.com/NavajyotiBayan)
-[![Website](https://img.shields.io/badge/Website-navajyoti.online-0b1210?style=for-the-badge&logo=googlechrome&logoColor=39ff88)](https://navajyoti.online)
+</div>
+
+---
+
+## `// signal`
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg">
+  <img alt="Public GitHub activity snapshot" src="./assets/stats-dark.svg" width="100%">
+</picture>
+
+</div>
+
+---
+
+<div align="center">
+
+```text
+$ echo "Curiosity → Experiment → Build" && exit 0
+```
+
+More public tools: [KSUN-Dubai-PixelOS](https://github.com/NavajyotiBayan/KSUN-Dubai-PixelOS) · [G-Takeout-Tools](https://github.com/NavajyotiBayan/G-Takeout-Tools) *(archived)*
 
 </div>

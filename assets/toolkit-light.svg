@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="88" viewBox="0 0 640 88" role="img" aria-label="Toolkit: Python, Shell, Kotlin, PowerShell, C++, JavaScript, HTML / CSS, AI Automation">
+  <!-- Row 1 -->
+  <rect x="6" y="8" width="148" height="32" rx="7" fill="#f6f8fa" stroke="#d0d7de"/>
+  <circle cx="24" cy="24" r="4.5" fill="#3572A5"/>
+  <text x="37" y="28" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#1f2328">Python</text>
+
+  <rect x="166" y="8" width="148" height="32" rx="7" fill="#f6f8fa" stroke="#d0d7de"/>
+  <circle cx="184" cy="24" r="4.5" fill="#5da632"/>
+  <text x="197" y="28" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#1f2328">Shell</text>
+
+  <rect x="326" y="8" width="148" height="32" rx="7" fill="#f6f8fa" stroke="#d0d7de"/>
+  <circle cx="344" cy="24" r="4.5" fill="#7c52cc"/>
+  <text x="357" y="28" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#1f2328">Kotlin</text>
+
+  <rect x="486" y="8" width="148" height="32" rx="7" fill="#f6f8fa" stroke="#d0d7de"/>
+  <circle cx="504" cy="24" r="4.5" fill="#2563eb"/>
+  <text x="517" y="28" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#1f2328">PowerShell</text>
+
+  <!-- Row 2 -->
+  <rect x="6" y="48" width="148" height="32" rx="7" fill="#f6f8fa" stroke="#d0d7de"/>
+  <circle cx="24" cy="64" r="4.5" fill="#db2777"/>
+  <text x="37" y="68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#1f2328">C++</text>
+
+  <rect x="166" y="48" width="148" height="32" rx="7" fill="#f6f8fa" stroke="#d0d7de"/>
+  <circle cx="184" cy="64" r="4.5" fill="#ca8a04"/>
+  <text x="197" y="68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#1f2328">JavaScript</text>
+
+  <rect x="326" y="48" width="148" height="32" rx="7" fill="#f6f8fa" stroke="#d0d7de"/>
+  <circle cx="344" cy="64" r="4.5" fill="#e34c26"/>
+  <text x="357" y="68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#1f2328">HTML / CSS</text>
+
+  <rect x="486" y="48" width="148" height="32" rx="7" fill="#dcfce7" stroke="#047857" stroke-opacity="0.7"/>
+  <circle cx="504" cy="64" r="4.5" fill="#047857"/>
+  <text x="517" y="68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#1f2328">AI Automation</text>
+</svg>
